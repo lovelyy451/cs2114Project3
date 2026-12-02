@@ -263,8 +263,8 @@ and music atop the view files that were previously created.
 | Additional hint requests | Dropped |
 | Personality-based dialogue | Implemented |
 | Expanded personality-specific dialogue | Implemented and tested |
-| View through Controller | Reported passing in D4 |
-| MVP runs without crashing | Reported passing in D4 |
+| View through Controller | Reported passing in D5 |
+| MVP runs without crashing | Reported passing in D5 |
 | Scope bad-input cases survive | Integrated and passing |
 | Reflection and final build plan | Documented |
 | Complete file attribution | Updated for D5 |
