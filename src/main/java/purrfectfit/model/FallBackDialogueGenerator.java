@@ -43,18 +43,19 @@ public class FallBackDialogueGenerator implements DialogueGenerator
         switch (customer.getPersonality())
         {
             case AGGRESSIVE:
-                return "Get me the " + items + ". Now!";
+                return "Are you deaf?! Get me the " + items + ", NOW!";
 
             case KIND:
                 return "Hi! Could you please help me find the "
                     + items + "? Thank you!";
 
             case IMPATIENT:
-                return "I need the " + items + ". Please hurry!";
+                return "I'm already late! Hurry and get me the "
+                    + items + "!";
 
             case RESPECTFUL:
-                return "Good afternoon. I would appreciate the "
-                    + items + ".";
+                return "Good day. May I kindly request the "
+                    + items + ", please?";
 
             default:
                 throw new IllegalStateException(

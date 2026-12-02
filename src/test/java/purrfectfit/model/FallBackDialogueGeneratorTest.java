@@ -1,4 +1,3 @@
-
 package purrfectfit.model;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -11,7 +10,7 @@ import org.junit.jupiter.api.BeforeEach;
  * and rejection of null customers.
  *
  * @author Lovesh Kataria
- * @version 11.11.2026
+ * @version 12.02.2026
  */
 public class FallBackDialogueGeneratorTest
 {
@@ -65,13 +64,11 @@ public class FallBackDialogueGeneratorTest
     @Test
     public void testAggressiveDialogue()
     {
-        
-
         Customer customer =
             new Customer(Personality.AGGRESSIVE, outfit, options);
 
         assertEquals(
-            "Get me the Cap, Suit, and Sneakers. Now!",
+            "Are you deaf?! Get me the Cap, Suit, and Sneakers, NOW!",
             generator.generateDialogue(customer));
     }
 
@@ -84,8 +81,6 @@ public class FallBackDialogueGeneratorTest
     @Test
     public void testKindDialogue()
     {
-        
-
         Customer customer =
             new Customer(Personality.KIND, outfit, options);
 
@@ -104,13 +99,12 @@ public class FallBackDialogueGeneratorTest
     @Test
     public void testImpatientDialogue()
     {
-        
-
         Customer customer =
             new Customer(Personality.IMPATIENT, outfit, options);
 
         assertEquals(
-            "I need the Cap, Suit, and Sneakers. Please hurry!",
+            "I'm already late! Hurry and get me the "
+                + "Cap, Suit, and Sneakers!",
             generator.generateDialogue(customer));
     }
 
@@ -123,14 +117,12 @@ public class FallBackDialogueGeneratorTest
     @Test
     public void testRespectfulDialogue()
     {
-        
-
         Customer customer =
             new Customer(Personality.RESPECTFUL, outfit, options);
 
         assertEquals(
-            "Good afternoon. I would appreciate the "
-                + "Cap, Suit, and Sneakers.",
+            "Good day. May I kindly request the "
+                + "Cap, Suit, and Sneakers, please?",
             generator.generateDialogue(customer));
     }
 
@@ -142,8 +134,6 @@ public class FallBackDialogueGeneratorTest
     @Test
     public void testNullCustomer()
     {
-        
-
         try
         {
             generator.generateDialogue(null);
