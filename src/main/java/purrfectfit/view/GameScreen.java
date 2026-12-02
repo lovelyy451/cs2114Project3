@@ -6,6 +6,8 @@ import purrfectfit.model.ClothingCategory;
 import purrfectfit.model.ClothingItem;
 import purrfectfit.model.Customer;
 
+import java.util.concurrent.ThreadLocalRandom;
+
 import java.awt.Color;
 import java.awt.Dimension;
 import java.awt.Font;
@@ -145,7 +147,7 @@ public class GameScreen
         }
         if (customer != null)
         {
-            baseImage = Assets.catBase(customer.getPersonality());
+            baseImage = Assets.catBase(ThreadLocalRandom.current().nextInt(Assets.CAT_VARIANTS));
             ClothingItem[][] given = customer.getAvailableOptions();
             for (ClothingItem[] row : given)
             {
