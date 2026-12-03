@@ -1,0 +1,12 @@
+There was not much that changed from our spec. The only changes were that we dropped the monetary system, weren't able to implement the AI generated dialogue, and moved where the timer was
+located.
+
+In week 10, separation of concerns did not make much sense to me. I had a general idea of how the MVC split up the code, but was unsure how it would be implemented. I also did not understand 
+whya controller was needed to communicate between the Model and View, and why they couldn't communicate directly to each other.
+Now, separation of concerns to me means separating each part of the application so the code is cleaner and runs smoothly. It is also easier to identify individual bugs and figure out where 
+things are going wrong. It is similar to how you have multiple files for different classes, rather than one file with all the classes in it, so it is not messy and confusing.
+
+MVC was helpful in separating the code and splitting up the work between us, as we had one person who was skilled with GUI and interface stuff who could do the view, and someone who was skilled
+with coding logic who could work on the model.
+MVC got in the way because it felt like it added an extra step in between the game logic and the view, and was a bit difficult at first to figure out how to connect everything. But we fleshed 
+it out quickly.
